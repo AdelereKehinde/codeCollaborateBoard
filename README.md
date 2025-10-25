@@ -113,7 +113,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/Jamal-09/code-collab.git
+git clone https://github.com/AdelereKehinde/code-collab.git
 cd code-collab
 ```
 
@@ -302,3 +302,4 @@ NEXT_PUBLIC_API_URL=http://localhost:5000
     <img src="https://img.shields.io/badge/Issues-Report%20Bug-orange" alt="Report Bug">
 
     <img src="https://img.shields.io/badge/Discussions-Join%20Community-blue" alt="Join Community">
+
